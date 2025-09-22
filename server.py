@@ -6,3 +6,6 @@ mcp = FastMCP(name="calculator")
 def multiply(a: float, b: float) -> float:
     """Multiplies two numbers together."""
     return a * b
+
+if __name__ == "__main__":
+    mcp.run()
